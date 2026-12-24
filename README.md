@@ -1,266 +1,238 @@
 <div align="center">
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Deepak Yadav — DR.STRANGE | Full-Stack Engineering, AI Systems and Backend Architecture" />
+
+  <img src="https://img.shields.io/badge/deepak--yadav-000000?style=for-the-badge&logo=npm&logoColor=CB3837" />
+  <img src="https://img.shields.io/badge/status-shipping-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/environment-production-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/version-always_improving-8A2BE2?style=for-the-badge" />
+
 </p>
 
-<p align="center">
-  <a href="https://deepak-yadav-dev.vercel.app/"><img src="./assets/portal.svg" width="420" alt="Explore my portfolio" /></a>
-</p>
-
-<p align="center">
-  <a href="https://deepak-yadav-dev.vercel.app/">Portfolio</a> ·
-  <a href="https://deepak-yadav-dev.vercel.app/resume">Resume</a> ·
-  <a href="https://linkedin.com/in/deepakyadav100">LinkedIn</a> ·
-  <a href="mailto:deepakyadav887900@gmail.com">Email</a> ·
-  <a href="https://github.com/DRSTRANGE-cloud">GitHub</a>
-</p>
-
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
 </div>
 
 ```bash
-$ identity
-DR.STRANGE // Deepak Yadav
-
 $ role
-Full-Stack Engineer
+Full Stack Engineer
 
-$ focus
-AI Systems · Backend Engineering · Cloud & Security
+$ stack
+AI Systems · Backend Engineering · Cloud Infrastructure
 
 $ mission
-Build useful products. Engineer dependable systems. Ship and improve.
+Building AI-powered products, from backend architecture to production deployment.
 
-$ status
-Open to full-stack, backend and applied AI opportunities.
+$ philosophy
+Build products. Solve problems. Ship software.
 ```
+---
 
-## Transmission // Who I Am
+## Who I Am
 
-**I build full-stack products and the backend systems that hold them up.**
+I approach software as products, not assignments — every project starts from a real problem, not a tutorial. I build AI-powered products, scalable backend systems, and cloud-native web applications, spanning resume intelligence platforms, LLM-driven recommendation engines, and logistics systems. Each product is built to solve a real problem and refined beyond the first working version through deployment, debugging, and iteration.
 
-I work across the path from product idea to deployed application: frontend experiences, APIs, data models, authentication, AI integration, and cloud deployment. My projects range from career intelligence and entertainment discovery to commerce, logistics, and security monitoring.
+I care about clean architecture over clever code — validating decisions through system design before writing implementation, then iterating based on how the system behaves once real users touch it. Debugging production systems is as much a part of my work as building them: migrating auth flows, fixing OAuth redirects, optimizing queries, and hardening deployments happen alongside new features, not after. My interests include backend architecture, distributed systems, AI integration, and developer-focused tooling.
 
-I approach software as a system—not just a collection of screens. I care about how data moves, how services interact, what happens when a dependency fails, and how a product behaves after deployment. Debugging production issues, refining architecture, and closing reliability gaps are part of building—not work left for later.
+---
 
-My current interests sit at the intersection of **full-stack engineering, AI-enabled applications, backend systems, and security engineering**.
+## Products I've Built
 
-## Engineering Protocol // How I Work
+### 01 · Cerevix AI
+**AI-powered career intelligence platform**
 
-| Principle | In practice |
-|---|---|
-| **Follow the data** | Trace features through the UI, API, storage, integrations, and failure paths. |
-| **Choose the simplest fit** | Introduce complexity only when the problem calls for it. |
-| **Make AI earn its place** | Use models where they add value; keep critical decisions deterministic and verifiable where possible. |
-| **Build for failure** | Treat auth, external APIs, deployment configuration, and edge cases as core engineering concerns. |
-| **Ship, observe, refine** | A deployment is the start of the feedback loop—not the finish line. |
+Combines resume intelligence, AI mock interviewing, and career analytics into a single platform — upload a resume and a job description, get an ATS score, a keyword gap analysis, and a full mock interview built around that specific role.
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+**Highlights**
+- Gemini-driven evaluation engine with persistent interview memory
+- Contextual, adaptive follow-up question generation
+- Automated resume PDF generation via Puppeteer
 
-## The Engineering Universe // Featured Systems
+**Biggest Challenge**
+Migrated authentication from cross-origin cookies to JWT + localStorage to eliminate cross-environment session failures, and configured dynamic CORS to support Vercel preview deployments.
 
-Six projects. Six different engineering problems. One continuous process of building, learning, and improving.
+**Tech Stack**
 
-### 01 // Sentinel Axon
-**Security event monitoring and AI-assisted threat investigation**
+![React 19](https://img.shields.io/badge/React_19-000000?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=47A248)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-000000?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FB015B)
 
-<a href="https://sentinel-axon.vercel.app"><img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon — security monitoring and threat investigation" /></a>
+[Live Demo](https://cerevix-ai.vercel.app) · [Repository](https://github.com/DRSTRANGE-cloud/Cerevix-AI)
 
-Sentinel Axon turns application telemetry into risk-scored incidents that security analysts can investigate with evidence-backed AI assistance. It combines a deterministic detection engine with an AI investigation pipeline—keeping risk scoring predictable while using AI to analyze and explain what happened.
+### 02 · Criticizer
+**AI-powered entertainment discovery platform**
 
-**Core capabilities**
-- Security event ingestion, normalization, and application/workspace monitoring.
-- Rule-based detection, risk scoring, event correlation, and incident creation.
-- AI-assisted investigation with log analysis, threat hypotheses, and recommended response.
-- Evidence-grounded findings designed to reference real event IDs.
-- Detection Lab: a read-only sandbox for rule tuning, scenario testing, and incident replay.
-- Integrated with Handmade Haven to receive telemetry from a real application.
+A full-stack movie and TV platform combining content discovery, community reviews, watchlists, and a conversational AI assistant into one cinematic experience.
 
-**Engineering focus:** Event-driven telemetry · Detection rules · Incident lifecycle · Evidence-backed AI · FastAPI · PostgreSQL · Next.js
+**Highlights**
+- LLM-powered chatbot (Groq) with persistent conversation history and 15-intent classification
+- Dual OAuth (Google + GitHub) alongside JWT-based sessions
+- Real-time TMDB data sync across ratings, reviews, and watchlists
 
-<p align="right"><a href="https://sentinel-axon.vercel.app">Live Dashboard</a> · <a href="https://github.com/DRSTRANGE-cloud/Sentinel-Axon">Source Code</a></p>
+**Production Lessons**
+Rebuilt the AI assistant from a rule-based system into an LLM-powered chatbot, then diagnosed and resolved four production-breaking issues — a database migration, an OAuth redirect mismatch, and a React lifecycle bug — to stabilize the live deployment.
 
-<details>
-<summary><b>Architecture note</b></summary>
-<br>
-Risk scores are determined by detection rules—not by the AI model. The AI layer investigates and explains incidents, while findings are expected to remain grounded in collected evidence. This separation improves consistency, traceability, and auditability.
-</details>
+**Tech Stack**
 
-### 02 // Cerevix AI
-**AI-powered career intelligence and interview preparation**
+![React 18](https://img.shields.io/badge/React_18-000000?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=009688)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-000000?style=flat-square&logo=mongodb&logoColor=47A248)
+![Groq AI](https://img.shields.io/badge/Groq_AI_(LLaMA_3)-000000?style=flat-square)
+![TMDB API](https://img.shields.io/badge/TMDB_API-000000?style=flat-square&logo=themoviedatabase&logoColor=01D277)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FB015B)
 
-<a href="https://cerevix-ai.vercel.app"><img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI — career intelligence platform" /></a>
+[Live Demo](https://criticizer.vercel.app) · [Repository](https://github.com/DRSTRANGE-cloud/Criticizer)
 
-Cerevix AI helps job seekers understand how their resumes align with a target role, identify skill and keyword gaps, and prepare through role-specific AI mock interviews—all within one career platform.
+### 03 · Handmade Haven
+**Production-ready artisan marketplace**
 
-**Core capabilities**
-- Resume and job-description analysis with ATS scoring and keyword gap insights.
-- AI-generated suggestions to improve role alignment.
-- Technical and behavioral mock interviews tailored to the target role.
-- Adaptive follow-up questions and persistent interview context.
-- Career analytics for resume scores, interview performance, and skill gaps.
-- ATS-friendly resume PDF generation using Puppeteer.
+A full-stack MERN marketplace connecting artisans directly with customers — product discovery, secure checkout, role-based access, and real-time order tracking from placement to delivery.
 
-**Engineering focus:** React · Express · MongoDB · JWT · Gemini AI · Structured AI output · PDF generation
+**Highlights**
+- Multiple payment gateways (PayPal + Cash on Delivery) with status tracking
+- Role-based access control across customer, seller, and admin flows
+- AI assistant for order queries and personalized product recommendations
+- Subject of a published, peer-reviewed research paper — see **Professional Highlights** below
 
-<p align="right"><a href="https://cerevix-ai.vercel.app">Live Demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Cerevix-AI">Source Code</a></p>
+**Architecture Decisions**
+Designed cloud-hosted backend services on MongoDB Atlas supporting concurrent order lifecycle tracking across multiple user roles, from placement through delivery confirmation.
 
-### 03 // Criticizer
-**AI-powered entertainment discovery and community platform**
+**Tech Stack**
 
-<a href="https://criticizer.vercel.app"><img src="./assets/criticizer.svg" width="100%" alt="Criticizer — entertainment discovery and reviews" /></a>
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-000000?style=flat-square&logo=mongodb&logoColor=47A248)
+![Stripe](https://img.shields.io/badge/Stripe-000000?style=flat-square&logo=stripe&logoColor=635BFF)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FB015B)
 
-Criticizer brings movie and TV discovery, community reviews, personal collections, and conversational recommendations into a cinematic experience. Users can explore content, share opinions, organize watchlists, and ask an AI assistant for recommendations.
+[Live Demo](https://handmade-haven-live.vercel.app) · [Repository](https://github.com/DRSTRANGE-cloud/Handmade-Haven)
 
-**Core capabilities**
-- Trending and categorized movie/TV discovery with TMDB data and search.
-- Community ratings, reviews, nested comments, likes, and discussions.
-- Watchlist, watched collection, user profiles, and personalized activity.
-- Groq-powered assistant for mood-based picks, comparisons, and recommendations.
-- Google and GitHub OAuth with JWT-based sessions.
-- Analytics and community insights presented through visual dashboards.
+### 04 · OrderSphere
+**Logistics platform with SLA monitoring**
 
-**Engineering focus:** React · FastAPI · MongoDB Atlas · TMDB API · Groq · OAuth · JWT · Async REST APIs
+A full-stack order-fulfillment platform simulating real-world logistics — multi-role dashboards, SLA breach detection, and complete audit trails, built with Flask and raw MySQL (no ORM).
 
-<p align="right"><a href="https://criticizer.vercel.app">Live Demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Criticizer">Source Code</a></p>
+**Highlights**
+- 5-stage order pipeline with a full audit log recording every status change
+- MySQL FULLTEXT Boolean search with proper indexing
+- Automatic SLA-breach detection (48-hour threshold) with live dashboard flagging
 
-### 04 // Handmade Haven
-**Full-stack artisan marketplace**
+**System Design**
+Built without an ORM abstraction layer — connection pooling, indexed full-text search, and query optimization were all handled directly to support concurrent request handling at the database level.
 
-<a href="https://handmade-haven-live.vercel.app"><img src="./assets/haven.svg" width="100%" alt="Handmade Haven — artisan marketplace" /></a>
+**Tech Stack**
 
-Handmade Haven connects artisans with customers through an online marketplace for handcrafted products. It supports the complete commerce journey—from discovery and checkout to order tracking and delivery management—with customer, seller, and admin workflows.
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=4479A1)
+![Werkzeug](https://img.shields.io/badge/Werkzeug_(PBKDF2)-000000?style=flat-square)
+![Jinja2](https://img.shields.io/badge/Jinja2-000000?style=flat-square&logo=jinja&logoColor=B41717)
 
-**Core capabilities**
-- Product discovery, categories, search, filters, product galleries, and reviews.
-- Shopping cart, checkout, customer profiles, saved addresses, and order history.
-- PayPal and Cash on Delivery with payment status tracking.
-- Order lifecycle and delivery tracking with seller/admin management flows.
-- AI assistant for order questions, product discovery, recommendations, and shipping guidance.
-- Security telemetry integration with Sentinel Axon.
+[Repository](https://github.com/DRSTRANGE-cloud/OrderSphere)
 
-**Engineering focus:** React · Redux · Node.js · Express · MongoDB Atlas · JWT · PayPal · Application telemetry
+### 05 · Melofy
+**Web-based music player**
 
-<p align="right"><a href="https://handmade-haven-live.vercel.app">Live Demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Handmade-Haven">Source Code</a></p>
+A Spotify-inspired music player built entirely in vanilla JavaScript — dynamic album loading, custom playback controls, and a fully responsive glassmorphic UI.
 
-<details>
-<summary><b>Research publication</b></summary>
-<br>
-Handmade Haven is also the subject of a published review paper: <a href="https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review">Handmade Haven: A Marketplace for Unique Artisan Creations – A Review</a>, IJPREMS, Vol. 04, Issue 11, November 2024.
-</details>
+**Highlights**
+- Dynamic album and track loading from JSON metadata, zero framework dependencies
+- Custom seekbar and volume control built on the native HTML5 Audio API
+- DOM update optimizations to eliminate layout shift across album transitions
 
-### 05 // Melofy
-**Browser-based music player built without a framework**
+**Frontend Engineering**
+Built to master core frontend engineering without framework overhead — direct DOM manipulation and manual UI state management in place of a component framework.
 
-<a href="https://melofy1.netlify.app"><img src="./assets/melofy.svg" width="100%" alt="Melofy — browser-based music player" /></a>
+**Tech Stack**
 
-Melofy is a Spotify-inspired web music player built with HTML, CSS, and vanilla JavaScript. It focuses on responsive interface design, dynamic music-library loading, and custom playback controls without relying on a frontend framework.
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/Vanilla_JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
-**Core capabilities**
-- Dynamic album and track loading from JSON metadata.
-- Custom playback, seekbar, and volume controls using the HTML5 Audio API.
-- Responsive album and playlist views with a glassmorphic visual style.
-- UI state and DOM updates managed directly with JavaScript.
-- Layout refinements to reduce visual shifts during album transitions.
+[Live Demo](https://melofy1.netlify.app) · [Repository](https://github.com/DRSTRANGE-cloud/Melofy)
 
-**Engineering focus:** HTML5 · CSS3 · Vanilla JavaScript · DOM manipulation · HTML5 Audio API
+---
 
-<p align="right"><a href="https://melofy1.netlify.app">Live Demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Melofy">Source Code</a></p>
+## Professional Highlights
 
-### 06 // OrderSphere
-**Order fulfillment and SLA monitoring system**
-
-OrderSphere models a logistics workflow through multi-role order management, status transitions, audit history, and service-level monitoring. It emphasizes backend and database fundamentals through a Flask application backed by raw MySQL queries rather than an ORM abstraction.
-
-**Core capabilities**
-- Multi-role dashboards for order fulfillment and operational management.
-- Five-stage order lifecycle with audit records for status changes.
-- SLA breach detection using a 48-hour threshold and dashboard flags.
-- MySQL FULLTEXT Boolean search with indexing.
-- Database connection pooling and direct query optimization.
-
-**Engineering focus:** Python · Flask · MySQL · SQL indexing · Connection pooling · Audit trails · SLA monitoring
-
-<p align="right"><a href="https://github.com/DRSTRANGE-cloud/OrderSphere">Source Code</a></p>
-
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
-
-## Arsenal // Technologies
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-090B16?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-090B16?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-090B16?style=for-the-badge&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-090B16?style=for-the-badge&logo=openjdk&logoColor=white)
-![C%2B%2B](https://img.shields.io/badge/C%2B%2B-090B16?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-
-**Frontend & UI**
-
-![React](https://img.shields.io/badge/React-090B16?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-090B16?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090B16?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-090B16?style=for-the-badge&logo=redux&logoColor=764ABC)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-090B16?style=for-the-badge&logo=framer&logoColor=0055FF)
-
-**Backend & Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-090B16?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-090B16?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-090B16?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-090B16?style=for-the-badge&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-090B16?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-090B16?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-090B16?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Redis](https://img.shields.io/badge/Redis-090B16?style=for-the-badge&logo=redis&logoColor=DC382D)
-
-**AI & Cloud**
-
-![Gemini](https://img.shields.io/badge/Gemini-090B16?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-![Groq](https://img.shields.io/badge/Groq-090B16?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-090B16?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-090B16?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-090B16?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-090B16?style=for-the-badge&logo=render&logoColor=46E3B7)
-
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
-
-## Field Record // Experience & Recognition
-
-**Cloud Computing Intern — Heuristic Academy**  
+**Cloud Computing Intern** — Heuristic Academy
 *June 2024 – July 2024*
 
-- AWS compute, storage, and identity: EC2, S3, IAM.
-- Cloud networking: VPC, subnets, NAT Gateways.
-- High availability: ELB, Auto Scaling, Route 53.
-- Monitoring and auditing: CloudWatch, CloudTrail.
+- **AWS Infrastructure** — EC2, S3, IAM
+- **Cloud Networking** — VPC, subnets, NAT Gateways
+- **High Availability** — ELB, Auto Scaling, Route 53
+- **Monitoring & Auditing** — CloudWatch, CloudTrail
 
 **Publication**
 
-[Handmade Haven: A Marketplace for Unique Artisan Creations – A Review](https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review)  
-IJPREMS · Vol. 04, Issue 11 · November 2024  
-DOI: [10.58257/IJPREMS36923](https://doi.org/10.58257/IJPREMS36923)
+**"Handmade Haven: A Marketplace for Unique Artisan Creations – A Review"**
+*IJPREMS, Vol. 04, Issue 11, pp. 1267–1275 — November 2024*
+DOI: [10.58257/IJPREMS36923](https://www.doi.org/10.58257/IJPREMS36923)
 
-**Certifications**
+Peer-reviewed research examining the platform's architecture and its role in connecting rural artisans directly with global consumers through technology.
 
-- AWS Academy Graduate — Machine Learning for NLP (2026)
-- Python Full Stack Development Internship — EduSkills Academy (2026)
+[Read the Paper](https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review)
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+---
 
-## Establish Connection // Let's Build
+## Technologies I Build With
 
-I'm interested in full-stack engineering, backend architecture, AI-enabled products, and security systems. I'm open to internships and opportunities where I can build meaningful software, solve hard problems, and keep growing as an engineer.
+**Languages**
 
-<p align="center">
-  <a href="https://deepak-yadav-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/deepakyadav100"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:deepakyadav887900@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/DRSTRANGE-cloud"><img src="https://img.shields.io/badge/GitHub-DRSTRANGE--cloud-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 
-<p align="center">
-  <b>Build products. Solve problems. Ship software.</b><br>
-  <a href="https://deepak-yadav-dev.vercel.app/contact">Let's build something meaningful.</a>
-</p>
+**Frontend**
+
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-000000?style=for-the-badge&logo=redux&logoColor=764ABC)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-000000?style=for-the-badge&logo=framer&logoColor=0055FF)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+**Database**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+**Cloud**
+
+![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=46E3B7)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
+---
+
+<div align="center">
+
+## Let's Build Something Great
+
+I'm always interested in discussing backend engineering, AI-powered applications, and scalable cloud systems — and open to collaborating on meaningful software.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/deepakyadav100)
+[![Gmail](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:deepakyadav887900@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DRSTRANGE-cloud)
+
+<br>
+
+*Open to full-stack and backend engineering roles.*
+
+</div>
