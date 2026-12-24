@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 72" width="520" height="72" role="img" aria-label="Enter the portfolio"><style>.cw{animation:s 40s linear infinite}.ccw{animation:s 28s linear infinite reverse}
+.tw{animation:t 3.5s ease-in-out infinite}.pl{animation:t 6s ease-in-out infinite}
+.fl{stroke-dasharray:6 14;animation:f 3s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}@keyframes t{50%{opacity:.25}}@keyframes f{to{stroke-dashoffset:-40}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M28 2H492L518 36 492 70H28L2 36Z" fill="#14060a" stroke="#f59e0b" stroke-width="2"/><path class="fl" d="M34 10H486L506 36 486 62H34L14 36Z" fill="none" stroke="#dc2626" stroke-width="2"/><text x="260" y="46" font-family="Impact,'Arial Narrow','Helvetica Neue',sans-serif" font-size="26" fill="#fde68a" text-anchor="middle" letter-spacing="3">ENTER THE PORTFOLIO  →</text></svg>
