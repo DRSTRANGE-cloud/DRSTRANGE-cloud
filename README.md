@@ -4,8 +4,6 @@
 
 <p align="center"><img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the sections of this profile." /></p>
 
-The real test starts after version one. Cross-origin auth, OAuth redirects, database migrations, rate limits: I trace the failure to its cause, fix it and ship again.
-
 ## The Code I Work By
 
 <p align="center"><img src="./assets/principles.svg" width="100%" alt="Four engineering principles: follow the data; choose the simplest fit; make AI earn its place; ship, observe and refine." /></p>
