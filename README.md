@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="./Assets/hero.svg" width="100%" alt="Deepak Yadav — Full Stack Engineer working across AI systems, backend engineering and cloud infrastructure." />
+  <img src="./assets/hero.svg" width="100%" alt="Deepak Yadav — Full Stack Engineer working across AI systems, backend engineering and cloud infrastructure." />
 </p>
 
 <p align="center">
   <a href="https://deepak-yadav-dev.vercel.app/">
-    <img src="./Assets/portal.svg" width="520" alt="Enter Deepak Yadav's portfolio" />
+    <img src="./assets/portal.svg" width="520" alt="Enter Deepak Yadav's portfolio" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./Assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
 </p>
 
 <h2 align="center">⟡ &nbsp; THE CODE I WORK BY &nbsp; ⟡</h2>
 
 <p align="center">
-  <img src="./Assets/principles.svg" width="100%" alt="Engineering principles: follow the data, choose the simplest fit, make AI earn its place, and ship, observe and refine." />
+  <img src="./assets/principles.svg" width="100%" alt="Engineering principles: follow the data, choose the simplest fit, make AI earn its place, and ship, observe and refine." />
 </p>
 
 <h2 align="center">⟡ &nbsp; SIX PORTALS &nbsp; ⟡</h2>
 
 <p align="center">
   <a href="https://sentinel-axon.vercel.app">
-    <img src="./Assets/sentinel.svg" width="100%" alt="Sentinel Axon — security events, explained incidents and analyst workflows. View the live demo." />
+    <img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon — security events, explained incidents and analyst workflows. View the live demo." />
   </a>
 </p>
 
@@ -42,7 +42,7 @@ A security operations platform that turns application telemetry into evidence-ba
 
 <p align="center">
   <a href="https://cerevix-ai.vercel.app">
-    <img src="./Assets/cerevix.svg" width="100%" alt="Cerevix AI — job-specific ATS analysis and adaptive mock interviews. View the live demo." />
+    <img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI — job-specific ATS analysis and adaptive mock interviews. View the live demo." />
   </a>
 </p>
 
@@ -62,7 +62,7 @@ An interview-preparation platform that tailors resume analysis and practice inte
 
 <p align="center">
   <a href="https://criticizer.vercel.app">
-    <img src="./Assets/criticizer.svg" width="100%" alt="Criticizer — movie and TV discovery, reviews, watchlists and a conversational assistant. View the live demo." />
+    <img src="./assets/criticizer.svg" width="100%" alt="Criticizer — movie and TV discovery, reviews, watchlists and a conversational assistant. View the live demo." />
   </a>
 </p>
 
@@ -82,7 +82,7 @@ A discovery and community platform for exploring movies and TV, sharing reviews 
 
 <p align="center">
   <a href="https://handmade-haven-live.vercel.app">
-    <img src="./Assets/haven.svg" width="100%" alt="Handmade Haven — an online marketplace connecting independent artisans with buyers. View the live demo." />
+    <img src="./assets/haven.svg" width="100%" alt="Handmade Haven — an online marketplace connecting independent artisans with buyers. View the live demo." />
   </a>
 </p>
 
@@ -102,7 +102,7 @@ A full-stack marketplace that helps artisans sell their work directly to custome
 
 <p align="center">
   <a href="https://melofy1.netlify.app">
-    <img src="./Assets/melofy.svg" width="100%" alt="Melofy — a browser-native music player built with JavaScript. Try the live demo." />
+    <img src="./assets/melofy.svg" width="100%" alt="Melofy — a browser-native music player built with JavaScript. Try the live demo." />
   </a>
 </p>
 
@@ -121,7 +121,7 @@ A responsive music player built with native browser technologies, without a fron
 
 <p align="center">
   <a href="https://github.com/DRSTRANGE-cloud/OrderSphere">
-    <img src="./Assets/ordersphere.svg" width="100%" alt="OrderSphere — order fulfilment tracking with audit history and SLA breach detection. View the repository." />
+    <img src="./assets/ordersphere.svg" width="100%" alt="OrderSphere — order fulfilment tracking with audit history and SLA breach detection. View the repository." />
   </a>
 </p>
 
@@ -140,23 +140,23 @@ An order-fulfilment system that makes progress, delays and status changes visibl
 </details>
 
 <p align="center">
-  <img src="./Assets/thread.svg" width="100%" alt="A violet arcane thread connecting selected projects to the engineering toolkit." />
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting selected projects to the engineering toolkit." />
 </p>
 
 <h2 align="center">⟡ &nbsp; ARSENAL &nbsp; ⟡</h2>
 
 <p align="center">
-  <img src="./Assets/arsenal.svg" width="100%" alt="Technology toolkit across programming languages, frontend and backend engineering, AI and LLM systems, databases, cloud infrastructure and developer tools." />
+  <img src="./assets/arsenal.svg" width="100%" alt="Technology toolkit across programming languages, frontend and backend engineering, AI and LLM systems, databases, cloud infrastructure and developer tools." />
 </p>
 
 <h2 align="center">⟡ &nbsp; FIELD RECORD &nbsp; ⟡</h2>
 
 <p align="center">
-  <img src="./Assets/field-record.svg" width="100%" alt="Professional experience, research publication, certifications and job simulations." />
+  <img src="./assets/field-record.svg" width="100%" alt="Professional experience, research publication, certifications and job simulations." />
 </p>
 
 <p align="center">
-  <img src="./Assets/journey.svg" width="100%" alt="Education journey: Diploma in Computer Engineering and B.E. in Computer Engineering at A.P. Shah Institute of Technology, expected May 2028." />
+  <img src="./assets/journey.svg" width="100%" alt="Education journey: Diploma in Computer Engineering and B.E. in Computer Engineering at A.P. Shah Institute of Technology, expected May 2028." />
 </p>
 
 <p align="center">
