@@ -1,119 +1,213 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 520 72" width="520" height="72">
+     viewBox="0 0 520 82" width="520" height="82"
+     role="img" aria-label="Enter the portfolio">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#110817"/>
+    <stop offset=".5" stop-color="#1d0c2c"/>
+    <stop offset="1" stop-color="#0b0710"/>
+  </linearGradient>
+
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fde68a"/>
+    <stop offset=".5" stop-color="#f59e0b"/>
+    <stop offset="1" stop-color="#b45309"/>
+  </linearGradient>
+
+  <radialGradient id="core">
+    <stop offset="0" stop-color="#fef3c7"/>
+    <stop offset=".3" stop-color="#f59e0b"/>
+    <stop offset="1" stop-color="#7c2d12" stop-opacity="0"/>
+  </radialGradient>
+
+  <filter id="amberGlow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
 
   <style>
     .energy {
-      stroke-dasharray: 3 9;
-      animation: drift 5s linear infinite;
+      stroke-dasharray: 3 8;
+      animation: drift 4s linear infinite;
     }
+
     .sigil {
-      transform-origin: 260px 36px;
-      animation: turn 24s linear infinite;
+      transform-box: view-box;
+      transform-origin: center;
+      animation: turn 22s linear infinite;
     }
+
+    .counter {
+      animation: turn 30s linear infinite reverse;
+    }
+
     .glow {
-      animation: breathe 3s ease-in-out infinite;
+      animation: breathe 2.5s ease-in-out infinite;
     }
+
+    .portal {
+      animation: pulse 4s ease-in-out infinite;
+    }
+
     @keyframes drift {
-      to { stroke-dashoffset: -48; }
+      to { stroke-dashoffset: -44; }
     }
+
     @keyframes turn {
       to { transform: rotate(360deg); }
     }
+
     @keyframes breathe {
-      50% { opacity: .4; }
+      50% { opacity: .35; }
     }
+
+    @keyframes pulse {
+      50% { stroke-opacity: .8; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
     }
   </style>
+</defs>
 
-  <rect width="520" height="72" fill="#0b0710"/>
+<!-- Background -->
+<rect width="520" height="82" rx="12" fill="#08060d"/>
 
-  <!-- Fractured dimensional frame -->
-  <path d="M22 8H183L197 15H323L337 8H498
-           L512 24V48L498 64H337L323 57H197L183 64H22
-           L8 48V24Z"
-        fill="#130910"
-        stroke="#f59e0b"
-        stroke-width="1.4"/>
+<!-- Dimensional frame -->
+<path d="M24 7H179L195 13H325L341 7H496
+         L513 23V59L496 75H341L325 69H195L179 75H24
+         L7 59V23Z"
+      fill="url(#bg)"
+      stroke="url(#gold)"
+      stroke-width="1.3"
+      class="portal"/>
 
-  <!-- Inner broken arcane border -->
-  <path d="M28 14H175L191 21H329L345 14H492
-           M28 58H175L191 51H329L345 58H492"
-        fill="none"
-        stroke="#7f1d1d"
-        stroke-width="1"/>
+<!-- Inner arcane border -->
+<path d="M29 13H174L191 19H329L346 13H491
+         M29 69H174L191 63H329L346 69H491"
+      fill="none"
+      stroke="#7c3aed"
+      stroke-opacity=".6"/>
 
-  <!-- Rift energy -->
-  <path d="M16 36H188 M332 36H504"
-        stroke="#8b5cf6"
-        stroke-width="1"
-        opacity=".6"
-        class="energy"/>
+<!-- Energy channels -->
+<path d="M20 41H170 M350 41H500"
+      stroke="#a855f7"
+      stroke-width="1"
+      opacity=".7"
+      class="energy"/>
 
-  <!-- Custom dimensional sigil -->
-  <g transform="translate(-175 0)"><g class="sigil">
-    <path d="M260 10L282 36L260 62L238 36Z"
-          fill="#100810"
+<path d="M20 39H170 M350 39H500"
+      stroke="#f59e0b"
+      stroke-width=".5"
+      opacity=".5"/>
+
+<!-- Left dimensional sigil -->
+<g transform="translate(85 41)">
+  <g class="sigil">
+    <path d="M0-27L22 0L0 27L-22 0Z"
+          fill="#110817"
           stroke="#f59e0b"
-          stroke-width="1.3"/>
-
-    <path d="M260 17L273 36L260 55L247 36Z"
-          fill="none"
-          stroke="#8b5cf6"
           stroke-width="1.2"/>
 
-    <path d="M260 24L266 36L260 48L254 36Z"
-          fill="#f59e0b"
-          opacity=".8"/>
-
-    <circle cx="260" cy="36" r="3"
-            fill="#fde68a"
-            class="glow"/>
-  </g></g>
-  <g transform="translate(175 0)"><g class="sigil">
-    <path d="M260 10L282 36L260 62L238 36Z"
-          fill="#100810"
-          stroke="#f59e0b"
-          stroke-width="1.3"/>
-
-    <path d="M260 17L273 36L260 55L247 36Z"
+    <path d="M0-19L15 0L0 19L-15 0Z"
           fill="none"
-          stroke="#8b5cf6"
+          stroke="#a855f7"
           stroke-width="1.2"/>
 
-    <path d="M260 24L266 36L260 48L254 36Z"
+    <path d="M0-11L9 0L0 11L-9 0Z"
           fill="#f59e0b"
-          opacity=".8"/>
+          fill-opacity=".25"
+          stroke="#fbbf24"
+          stroke-width="1"/>
 
-    <circle cx="260" cy="36" r="3"
-            fill="#fde68a"
-            class="glow"/>
-  </g></g>
-
-  <!-- Glyph fragments -->
-  <g stroke="#f59e0b" fill="none" stroke-width="1">
-    <path d="M34 27V45 M40 30V42"/>
-    <path d="M480 27V45 M486 30V42"/>
+    <path d="M0-27V-11 M22 0H9 M0 27V11 M-22 0H-9"
+          stroke="#fde68a"
+          stroke-width="1"/>
   </g>
 
-  <!-- Main CTA -->
-  <text x="260" y="41"
-        font-family="Cinzel, Georgia, serif"
-        font-size="17"
-        font-weight="600"
-        letter-spacing="2.5"
-        text-anchor="middle" textLength="250" lengthAdjust="spacingAndGlyphs"
-        fill="#fde68a">
-    ENTER THE PORTFOLIO
-  </text>
+  <g class="counter">
+    <circle r="31"
+            fill="none"
+            stroke="#8b5cf6"
+            stroke-width=".8"
+            stroke-dasharray="2 7"/>
 
-  <!-- Corner energy marks -->
-  <g fill="#8b5cf6">
-    <circle cx="22" cy="8" r="2"/>
-    <circle cx="498" cy="8" r="2"/>
-    <circle cx="22" cy="64" r="2"/>
-    <circle cx="498" cy="64" r="2"/>
+    <path d="M0-31L4-26L0-21L-4-26Z"
+          fill="#a855f7"/>
   </g>
+
+  <circle r="7" fill="url(#core)" class="glow"/>
+  <circle r="2.5" fill="#fde68a" filter="url(#amberGlow)"/>
+</g>
+
+<!-- Right dimensional sigil -->
+<g transform="translate(435 41)">
+  <g class="sigil">
+    <path d="M0-27L22 0L0 27L-22 0Z"
+          fill="#110817"
+          stroke="#f59e0b"
+          stroke-width="1.2"/>
+
+    <path d="M0-19L15 0L0 19L-15 0Z"
+          fill="none"
+          stroke="#a855f7"
+          stroke-width="1.2"/>
+
+    <path d="M0-11L9 0L0 11L-9 0Z"
+          fill="#f59e0b"
+          fill-opacity=".25"
+          stroke="#fbbf24"
+          stroke-width="1"/>
+
+    <path d="M0-27V-11 M22 0H9 M0 27V11 M-22 0H-9"
+          stroke="#fde68a"
+          stroke-width="1"/>
+  </g>
+
+  <g class="counter">
+    <circle r="31"
+            fill="none"
+            stroke="#8b5cf6"
+            stroke-width=".8"
+            stroke-dasharray="2 7"/>
+
+    <path d="M0-31L4-26L0-21L-4-26Z"
+          fill="#a855f7"/>
+  </g>
+
+  <circle r="7" fill="url(#core)" class="glow"/>
+  <circle r="2.5" fill="#fde68a" filter="url(#amberGlow)"/>
+</g>
+
+<!-- Glyph fragments -->
+<g stroke="#fbbf24" fill="none" stroke-width="1">
+  <path d="M39 30V52 M45 33V49"/>
+  <path d="M475 30V52 M481 33V49"/>
+</g>
+
+<!-- CTA text -->
+<text x="260" y="46"
+      font-family="Cinzel, Georgia, serif"
+      font-size="16"
+      font-weight="600"
+      letter-spacing="2"
+      text-anchor="middle"
+      fill="#fde68a">
+  ENTER THE PORTFOLIO
+</text>
+
+<!-- Corner energy anchors -->
+<g fill="#f59e0b" filter="url(#amberGlow)">
+  <circle cx="24" cy="7" r="1.8"/>
+  <circle cx="496" cy="7" r="1.8"/>
+  <circle cx="24" cy="75" r="1.8"/>
+  <circle cx="496" cy="75" r="1.8"/>
+</g>
+
 </svg>
