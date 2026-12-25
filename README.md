@@ -12,13 +12,13 @@
   <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
 </p>
 
-## The Code I Work By
+<h2 align="center">⟡ &nbsp; THE CODE I WORK BY &nbsp; ⟡</h2>
 
 <p align="center">
   <img src="./assets/principles.svg" width="100%" alt="Engineering principles: follow the data, choose the simplest fit, make AI earn its place, and ship, observe and refine." />
 </p>
 
-## Selected Work
+<h2 align="center">⟡ &nbsp; SIX PORTALS &nbsp; ⟡</h2>
 
 <p align="center">
   <a href="https://sentinel-axon.vercel.app">
@@ -143,25 +143,36 @@ An order-fulfilment system that makes progress, delays and status changes visibl
   <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting selected projects to the engineering toolkit." />
 </p>
 
-## Arsenal
+<h2 align="center">⟡ &nbsp; ARSENAL &nbsp; ⟡</h2>
 
 <p align="center">
   <img src="./assets/arsenal.svg" width="100%" alt="Technology toolkit across programming languages, frontend and backend engineering, AI and LLM systems, databases, cloud infrastructure and developer tools." />
 </p>
 
-## Field Record
+<h2 align="center">⟡ &nbsp; FIELD RECORD &nbsp; ⟡</h2>
 
 <p align="center">
   <img src="./assets/field-record.svg" width="100%" alt="Professional experience, research publication, certifications and job simulations." />
 </p>
 
-- **Cloud Intern — Heuristic Academy** · June–July 2024  
-  Hands-on exposure to AWS compute, storage, identity, networking, scaling and monitoring services.
-- **Research publication** · *Handmade Haven: A Marketplace for Unique Artisan Creations – A Review*  
-  IJPREMS, Vol. 04, Issue 11, November 2024. [Read paper](https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review) · [DOI: 10.58257/IJPREMS36923](https://www.doi.org/10.58257/IJPREMS36923)
-- **AWS Academy Graduate** · Machine Learning for Natural Language Processing, July 2026
-- **Python Full Stack Development Internship** · EduSkills Academy, March 2026
-- **Forage job simulations** · Tata GenAI Powered Data Analytics (December 2025); JPMorgan Chase Software Engineering (December 2025); Accenture UK Introduction to Technology (July 2025)
+<table>
+  <tr>
+    <td width="24%"><strong>EXPERIENCE</strong></td>
+    <td><strong>Cloud Intern</strong> · Heuristic Academy <br /><sub>June–July 2024</sub><br />Hands-on exposure to AWS compute, storage, identity, networking, scaling and monitoring services.</td>
+  </tr>
+  <tr>
+    <td><strong>RESEARCH</strong></td>
+    <td><strong><em>Handmade Haven: A Marketplace for Unique Artisan Creations – A Review</em></strong><br /><sub>IJPREMS · Vol. 04, Issue 11 · November 2024</sub><br /><a href="https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review">Read paper</a> · <a href="https://www.doi.org/10.58257/IJPREMS36923">DOI: 10.58257/IJPREMS36923</a></td>
+  </tr>
+  <tr>
+    <td><strong>CREDENTIALS</strong></td>
+    <td><strong>AWS Academy Graduate</strong> · Machine Learning for Natural Language Processing <br /><sub>July 2026</sub><br /><strong>Python Full Stack Development Internship</strong> · EduSkills Academy <br /><sub>March 2026</sub></td>
+  </tr>
+  <tr>
+    <td><strong>JOB SIMULATIONS</strong></td>
+    <td>Tata · GenAI Powered Data Analytics <sub>(December 2025)</sub><br />JPMorgan Chase · Software Engineering <sub>(December 2025)</sub><br />Accenture UK · Introduction to Technology <sub>(July 2025)</sub><br /><sub>Completed through Forage</sub></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="./assets/journey.svg" width="100%" alt="Education journey: Diploma in Computer Engineering and B.E. in Computer Engineering at A.P. Shah Institute of Technology, expected May 2028." />
