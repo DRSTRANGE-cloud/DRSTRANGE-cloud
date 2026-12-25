@@ -9,23 +9,11 @@
 <a href="mailto:deepakyadav887900@gmail.com"><img src="https://img.shields.io/badge/Email-2e1065?style=for-the-badge&logo=gmail&logoColor=fbbf24" alt="Email" /></a>
 </p>
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 ## Origin
 
-```bash
-$ role
-Full Stack Engineer
-
-$ stack
-AI Systems · Backend Engineering · Cloud Infrastructure
-
-$ mission
-Building AI-powered products, from backend architecture to production deployment.
-
-$ philosophy
-Build products. Solve problems. Ship software.
-```
+<p align="center"><img src="./assets/origin.svg" width="100%" alt="Role: Full Stack Engineer. Stack: AI Systems, Backend Engineering, Cloud Infrastructure. Mission: Building AI-powered products, from backend architecture to production deployment. Philosophy: Build products. Solve problems. Ship software." /></p>
 
 The real test starts after version one. Cross-origin auth, OAuth redirects, database migrations, rate limits: I trace the failure to its cause, fix it and ship again.
 
@@ -38,7 +26,7 @@ The real test starts after version one. Cross-origin auth, OAuth redirects, data
 | **Make AI earn its place** | Use models where they improve the product, and design for when they fail. |
 | **Ship, observe, refine** | A deployment is the start of the feedback loop. |
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 ## Six Portals
 
@@ -149,58 +137,13 @@ An order fulfilment system that makes delays and status changes visible to each 
 
 <p align="right"><a href="https://github.com/DRSTRANGE-cloud/OrderSphere">Source code</a></p>
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 ## Arsenal
 
-**Programming Languages**<br>
-<img src="https://img.shields.io/badge/Python-0b0716?style=for-the-badge&logo=python&logoColor=fbbf24" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-0b0716?style=for-the-badge&logo=typescript&logoColor=fbbf24" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0b0716?style=for-the-badge&logo=javascript&logoColor=fbbf24" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Java-0b0716?style=for-the-badge&logo=openjdk&logoColor=fbbf24" alt="Java" />
-<img src="https://img.shields.io/badge/C%2B%2B-0b0716?style=for-the-badge&logo=cplusplus&logoColor=fbbf24" alt="C++" />
+<p align="center"><img src="./assets/arsenal.svg" width="100%" alt="Programming Languages: Python, TypeScript, JavaScript, Java, C++; Frontend Engineering: React, Next.js, Redux Toolkit, Tailwind CSS, Framer Motion; Backend Engineering: Node.js, Express, FastAPI, Flask, JWT; AI and LLM Systems: Gemini, Groq, AI Agents; Databases and Data Engineering: PostgreSQL, MongoDB, MySQL, Redis, NumPy, Pandas; Cloud Infrastructure and DevOps: AWS, Docker, Docker Compose, Vercel, Render; Developer Tools: Git, GitHub, Postman, Cursor" /></p>
 
-**Frontend Engineering**<br>
-<img src="https://img.shields.io/badge/React-0b0716?style=for-the-badge&logo=react&logoColor=fbbf24" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0b0716?style=for-the-badge&logo=nextdotjs&logoColor=fbbf24" alt="Next.js" />
-<img src="https://img.shields.io/badge/Redux_Toolkit-0b0716?style=for-the-badge&logo=redux&logoColor=fbbf24" alt="Redux Toolkit" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0b0716?style=for-the-badge&logo=tailwindcss&logoColor=fbbf24" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Framer_Motion-0b0716?style=for-the-badge&logo=framer&logoColor=fbbf24" alt="Framer Motion" />
-
-**Backend Engineering**<br>
-<img src="https://img.shields.io/badge/Node.js-0b0716?style=for-the-badge&logo=nodedotjs&logoColor=fbbf24" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-0b0716?style=for-the-badge&logo=express&logoColor=fbbf24" alt="Express" />
-<img src="https://img.shields.io/badge/FastAPI-0b0716?style=for-the-badge&logo=fastapi&logoColor=fbbf24" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-0b0716?style=for-the-badge&logo=flask&logoColor=fbbf24" alt="Flask" />
-<img src="https://img.shields.io/badge/JWT-0b0716?style=for-the-badge&logo=jsonwebtokens&logoColor=fbbf24" alt="JWT" />
-
-**AI and LLM Systems**<br>
-<img src="https://img.shields.io/badge/Gemini-0b0716?style=for-the-badge&logo=googlegemini&logoColor=fbbf24" alt="Gemini" />
-<img src="https://img.shields.io/badge/Groq-0b0716?style=for-the-badge" alt="Groq" />
-<img src="https://img.shields.io/badge/AI_Agents-0b0716?style=for-the-badge" alt="AI Agents" />
-
-**Databases and Data Engineering**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-0b0716?style=for-the-badge&logo=postgresql&logoColor=fbbf24" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-0b0716?style=for-the-badge&logo=mongodb&logoColor=fbbf24" alt="MongoDB" />
-<img src="https://img.shields.io/badge/MySQL-0b0716?style=for-the-badge&logo=mysql&logoColor=fbbf24" alt="MySQL" />
-<img src="https://img.shields.io/badge/Redis-0b0716?style=for-the-badge&logo=redis&logoColor=fbbf24" alt="Redis" />
-<img src="https://img.shields.io/badge/NumPy-0b0716?style=for-the-badge&logo=numpy&logoColor=fbbf24" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-0b0716?style=for-the-badge&logo=pandas&logoColor=fbbf24" alt="Pandas" />
-
-**Cloud Infrastructure and DevOps**<br>
-<img src="https://img.shields.io/badge/AWS-0b0716?style=for-the-badge" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-0b0716?style=for-the-badge&logo=docker&logoColor=fbbf24" alt="Docker" />
-<img src="https://img.shields.io/badge/Docker_Compose-0b0716?style=for-the-badge&logo=docker&logoColor=fbbf24" alt="Docker Compose" />
-<img src="https://img.shields.io/badge/Vercel-0b0716?style=for-the-badge&logo=vercel&logoColor=fbbf24" alt="Vercel" />
-<img src="https://img.shields.io/badge/Render-0b0716?style=for-the-badge&logo=render&logoColor=fbbf24" alt="Render" />
-
-**Developer Tools**<br>
-<img src="https://img.shields.io/badge/Git-0b0716?style=for-the-badge&logo=git&logoColor=fbbf24" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0b0716?style=for-the-badge&logo=github&logoColor=fbbf24" alt="GitHub" />
-<img src="https://img.shields.io/badge/Postman-0b0716?style=for-the-badge&logo=postman&logoColor=fbbf24" alt="Postman" />
-<img src="https://img.shields.io/badge/Cursor-0b0716?style=for-the-badge&logo=cursor&logoColor=fbbf24" alt="Cursor" />
-
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 ## Field Record
 
@@ -219,6 +162,6 @@ AWS compute, storage, identity, networking, scaling and monitoring: EC2, S3, IAM
 
 <p align="center"><img src="./assets/journey.svg" width="100%" alt="Engineering journey: Diploma, AWS internship, publication, B.E. in progress, graduation in May 2028" /></p>
 
-<p align="center"><img src="./assets/thread.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 <p align="center"><b>Open to full-stack, backend and applied AI opportunities.</b><br>Bring me the hard problem. <a href="https://deepak-yadav-dev.vercel.app/contact">Let’s build it.</a></p>

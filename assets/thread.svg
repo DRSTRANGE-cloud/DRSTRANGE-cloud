@@ -1,9 +1,9 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 780 200" width="780" height="200">
   <title>The Astral Ouroboros</title>
   <desc>An ancient celestial serpent circle surrounding an arcane star sigil.</desc>
 
-  <rect width="900" height="240" fill="#070707"/>
+  
 
   <!-- Faint celestial axis -->
   <path d="M70 120 H330 M570 120 H830"
