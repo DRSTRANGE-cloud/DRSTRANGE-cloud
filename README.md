@@ -2,15 +2,6 @@
 
 <p align="center"><a href="https://deepak-yadav-dev.vercel.app/"><img src="./assets/portal.svg" width="420" alt="Enter the portfolio" /></a></p>
 
-<p align="center">
-<a href="https://deepak-yadav-dev.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-2e1065?style=for-the-badge" alt="Resume" /></a>
-<a href="https://linkedin.com/in/deepakyadav100"><img src="https://img.shields.io/badge/LinkedIn-2e1065?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://github.com/DRSTRANGE-cloud"><img src="https://img.shields.io/badge/GitHub-2e1065?style=for-the-badge&logo=github&logoColor=fbbf24" alt="GitHub" /></a>
-<a href="mailto:deepakyadav887900@gmail.com"><img src="https://img.shields.io/badge/Email-2e1065?style=for-the-badge&logo=gmail&logoColor=fbbf24" alt="Email" /></a>
-</p>
-
-<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
-
 ## Origin
 
 <p align="center"><img src="./assets/origin.svg" width="100%" alt="Role: Full Stack Engineer. Stack: AI Systems, Backend Engineering, Cloud Infrastructure. Mission: Building AI-powered products, from backend architecture to production deployment. Philosophy: Build products. Solve problems. Ship software." /></p>
