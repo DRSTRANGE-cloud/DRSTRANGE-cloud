@@ -2,23 +2,6 @@
 
 <p align="center"><a href="https://deepak-yadav-dev.vercel.app/"><img src="./assets/portal.svg" width="420" alt="Enter the portfolio" /></a></p>
 
-## Origin
-
-<p align="center"><img src="./assets/origin.svg" width="100%" alt="Role: Full Stack Engineer. Stack: AI Systems, Backend Engineering, Cloud Infrastructure. Mission: Building AI-powered products, from backend architecture to production deployment. Philosophy: Build products. Solve problems. Ship software." /></p>
-
-The real test starts after version one. Cross-origin auth, OAuth redirects, database migrations, rate limits: I trace the failure to its cause, fix it and ship again.
-
-## The Code I Work By
-
-| Principle | In practice |
-|---|---|
-| **Follow the data** | Trace every feature through UI, API, storage and failure paths. |
-| **Choose the simplest fit** | Add a moving part only when the problem demands it. |
-| **Make AI earn its place** | Use models where they improve the product, and design for when they fail. |
-| **Ship, observe, refine** | A deployment is the start of the feedback loop. |
-
-<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
-
 ## Six Portals
 
 <a href="https://sentinel-axon.vercel.app"><img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon: open live demo" /></a>
@@ -127,8 +110,6 @@ An order fulfilment system that makes delays and status changes visible to each 
 </details>
 
 <p align="right"><a href="https://github.com/DRSTRANGE-cloud/OrderSphere">Source code</a></p>
-
-<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
 
 ## Arsenal
 
