@@ -1,34 +1,108 @@
-<g transform="translate(450 30)">
 
-  <!-- Static outer astral ring -->
-  <circle r="23"
-          fill="#0b0716"
-          stroke="#8b5cf6"
-          stroke-width="1.2"
-          stroke-dasharray="3 5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <title>The Astral Ouroboros</title>
+  <desc>An ancient celestial serpent circle surrounding an arcane star sigil.</desc>
 
-  <!-- Inner amber ring -->
-  <circle r="17"
-          fill="#0b0716"
-          stroke="#f59e0b"
-          stroke-width="1.5"/>
+  <rect width="900" height="240" fill="#070707"/>
 
-  <!-- Mystical eye -->
-  <path d="M-13 0 Q0 -12 13 0 Q0 12 -13 0Z"
-        fill="#0b0716"
-        stroke="#f59e0b"
-        stroke-width="1.5"/>
+  <!-- Faint celestial axis -->
+  <path d="M70 120 H330 M570 120 H830"
+        stroke="#8b5cf6" stroke-width=".6" opacity=".35"/>
 
-  <!-- Arcane pupil -->
-  <circle r="4"
-          fill="#8b5cf6"
-          stroke="#f59e0b"
-          stroke-width="1"/>
+  <!-- Serpent's broken circular body -->
+  <circle cx="450" cy="120" r="76"
+          fill="none" stroke="#b88a42" stroke-width="1.5"
+          stroke-dasharray="305 42 90 40" transform="rotate(-18 450 120)"/>
 
-  <!-- Orbital sparks -->
-  <circle cx="0" cy="-26" r="1.5" fill="#f59e0b"/>
-  <circle cx="0" cy="26" r="1.5" fill="#8b5cf6"/>
-  <circle cx="-26" cy="0" r="1.5" fill="#8b5cf6"/>
-  <circle cx="26" cy="0" r="1.5" fill="#f59e0b"/>
+  <circle cx="450" cy="120" r="69"
+          fill="none" stroke="#8b5cf6" stroke-width=".8"
+          stroke-dasharray="180 22 130 100" transform="rotate(38 450 120)"/>
 
-</g>
+  <!-- Serpent head -->
+  <path d="M505 57
+           Q527 43 545 57
+           L532 76
+           L516 72
+           L505 57 Z"
+        fill="#070707" stroke="#d6a85b" stroke-width="1.5"/>
+
+  <path d="M521 61 L530 65 L522 69"
+        fill="none" stroke="#8b5cf6" stroke-width="1.2"/>
+
+  <!-- Tail -->
+  <path d="M390 182
+           Q370 198 351 185
+           L365 170
+           L381 176 Z"
+        fill="#070707" stroke="#d6a85b" stroke-width="1.4"/>
+
+  <!-- Inner orbital rings -->
+  <ellipse cx="450" cy="120" rx="48" ry="28"
+           fill="none" stroke="#8b5cf6" stroke-width=".9"
+           transform="rotate(-35 450 120)"/>
+
+  <ellipse cx="450" cy="120" rx="48" ry="28"
+           fill="none" stroke="#d6a85b" stroke-width=".7"
+           transform="rotate(35 450 120)"/>
+
+  <!-- Central custom astral glyph -->
+  <path d="M450 82
+           L461 109
+           L488 120
+           L461 131
+           L450 158
+           L439 131
+           L412 120
+           L439 109 Z"
+        fill="none" stroke="#d6a85b" stroke-width="1.5"/>
+
+  <path d="M450 94
+           L450 146
+           M424 120 H476
+           M432 102 L468 138
+           M468 102 L432 138"
+        fill="none" stroke="#8b5cf6" stroke-width=".8"/>
+
+  <circle cx="450" cy="120" r="5"
+          fill="#d6a85b"/>
+  <circle cx="450" cy="120" r="10"
+          fill="none" stroke="#8b5cf6" stroke-width=".8"/>
+
+  <!-- Runes around the circle -->
+  <g fill="none" stroke="#d6a85b" stroke-width="1">
+    <path d="M450 29 V41 M444 35 H456"/>
+    <path d="M450 199 V211 M444 205 H456"/>
+    <path d="M359 120 H371 M365 114 V126"/>
+    <path d="M529 120 H541 M535 114 V126"/>
+    <path d="M388 55 L396 63 M396 55 L388 63"/>
+    <path d="M504 177 L512 185 M512 177 L504 185"/>
+  </g>
+
+  <!-- Orbital constellation -->
+  <g fill="#8b5cf6">
+    <circle cx="386" cy="78" r="2"/>
+    <circle cx="514" cy="78" r="2"/>
+    <circle cx="386" cy="162" r="2"/>
+    <circle cx="514" cy="162" r="2"/>
+    <circle cx="450" cy="44" r="1.5"/>
+    <circle cx="450" cy="196" r="1.5"/>
+  </g>
+
+  <!-- Decorative end sigils -->
+  <g stroke="#d6a85b" fill="none" stroke-width="1">
+    <path d="M92 120 L108 104 L124 120 L108 136 Z"/>
+    <path d="M776 120 L792 104 L808 120 L792 136 Z"/>
+    <circle cx="108" cy="120" r="4"/>
+    <circle cx="792" cy="120" r="4"/>
+  </g>
+
+  <!-- Fine stellar dust -->
+  <g fill="#f5e6c8">
+    <circle cx="220" cy="104" r=".8"/>
+    <circle cx="275" cy="135" r="1"/>
+    <circle cx="315" cy="90" r=".7"/>
+    <circle cx="585" cy="150" r=".8"/>
+    <circle cx="640" cy="105" r="1"/>
+    <circle cx="690" cy="132" r=".7"/>
+  </g>
+</svg>
