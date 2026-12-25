@@ -1,0 +1,202 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">The Arcane Path — My Journey</title>
+  <desc id="desc">A mystical violet timeline showing education, internship, publication, present studies, and future graduation.</desc>
+
+  <defs>
+    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#51218b"/>
+      <stop offset="45%" stop-color="#a855f7"/>
+      <stop offset="72%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+
+    <radialGradient id="core">
+      <stop offset="0%" stop-color="#e9d5ff" stop-opacity=".95"/>
+      <stop offset="35%" stop-color="#a855f7" stop-opacity=".7"/>
+      <stop offset="100%" stop-color="#581c87" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="present">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity=".3"/>
+      <stop offset="65%" stop-color="#7e22ce" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#581c87" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <style>
+      .heading {
+        font-family: 'Georgia', serif;
+        font-size: 23px;
+        letter-spacing: 4px;
+        fill: #e9d5ff;
+      }
+      .label {
+        font-family: 'Arial', sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 1.2px;
+        fill: #eee2ff;
+      }
+      .sub {
+        font-family: 'Arial', sans-serif;
+        font-size: 11px;
+        letter-spacing: 1.8px;
+        fill: #a78bca;
+      }
+      .line {
+        fill: none;
+        stroke: url(#energy);
+        stroke-width: 2;
+      }
+      .node {
+        fill: #170d24;
+        stroke: #8b5cf6;
+        stroke-width: 1.5;
+      }
+      .symbol {
+        fill: none;
+        stroke: #c4a1ff;
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .star {
+        fill: #c4b5fd;
+        opacity: .5;
+      }
+    </style>
+  </defs>
+
+  <!-- Cosmic backdrop -->
+  <rect width="1000" height="300" fill="#090610"/>
+
+  <g class="star">
+    <circle cx="65" cy="42" r="1.3"/>
+    <circle cx="158" cy="90" r="1"/>
+    <circle cx="245" cy="32" r="1.4"/>
+    <circle cx="338" cy="78" r="1"/>
+    <circle cx="455" cy="35" r="1.2"/>
+    <circle cx="548" cy="82" r="1"/>
+    <circle cx="654" cy="38" r="1.3"/>
+    <circle cx="750" cy="83" r="1"/>
+    <circle cx="862" cy="35" r="1.2"/>
+    <circle cx="950" cy="90" r="1.4"/>
+    <circle cx="90" cy="240" r="1"/>
+    <circle cx="210" cy="260" r="1.3"/>
+    <circle cx="355" cy="235" r="1"/>
+    <circle cx="470" cy="270" r="1.2"/>
+    <circle cx="610" cy="245" r="1"/>
+    <circle cx="780" cy="265" r="1.3"/>
+    <circle cx="900" cy="235" r="1"/>
+  </g>
+
+  <!-- Heading -->
+  <text x="500" y="32" text-anchor="middle" class="heading">THE ARCANE PATH</text>
+  <text x="500" y="51" text-anchor="middle" class="sub">A JOURNEY OF KNOWLEDGE · CREATION · ASCENSION</text>
+
+  <!-- Energy path -->
+  <path d="M95 155 C250 155 345 155 500 155 S750 155 905 155"
+        stroke="#8b5cf6" stroke-width="12" opacity=".12" fill="none" filter="url(#softGlow)"/>
+  <path d="M95 155 C250 155 345 155 500 155 S750 155 905 155"
+        class="line" opacity=".35"/>
+  <path d="M95 155 C250 155 345 155 500 155 S750 155 905 155"
+        stroke="url(#energy)" stroke-width="2.2" fill="none" filter="url(#glow)"/>
+
+  <!-- Diploma: foundational milestone -->
+  <g transform="translate(110 155)">
+    <circle r="29" fill="#7c3aed" opacity=".08"/>
+    <circle r="22" class="node"/>
+    <circle r="16" class="symbol" opacity=".65"/>
+    <path d="M-8 -5 L8 -5 L8 7 L-8 7 Z M-4 -9 L4 -9 M-4 0 L4 0"
+          class="symbol"/>
+    <circle cx="13" cy="-13" r="3" fill="#a78bfa"/>
+  </g>
+  <text x="110" y="202" text-anchor="middle" class="label">DIPLOMA</text>
+  <text x="110" y="220" text-anchor="middle" class="sub">FOUNDATIONS</text>
+
+  <!-- AWS Internship -->
+  <g transform="translate(305 155)">
+    <circle r="29" fill="#7c3aed" opacity=".08"/>
+    <circle r="22" class="node"/>
+    <path d="M-11 0 L-4 -8 L4 -8 L11 0 L4 8 L-4 8 Z" class="symbol"/>
+    <path d="M-6 0 L-1 5 L7 -5" class="symbol"/>
+  </g>
+  <text x="305" y="202" text-anchor="middle" class="label">AWS INTERNSHIP</text>
+  <text x="305" y="220" text-anchor="middle" class="sub">JUN — JUL 2024</text>
+
+  <!-- Publication -->
+  <g transform="translate(500 155)">
+    <circle r="29" fill="#7c3aed" opacity=".08"/>
+    <circle r="22" class="node"/>
+    <path d="M-9 -11 L5 -11 L10 -6 L10 11 L-9 11 Z M5 -11 L5 -6 L10 -6"
+          class="symbol"/>
+    <path d="M-5 -2 L6 -2 M-5 3 L6 3 M-5 8 L2 8" class="symbol"/>
+  </g>
+  <text x="500" y="202" text-anchor="middle" class="label">PUBLICATION</text>
+  <text x="500" y="220" text-anchor="middle" class="sub">NOV 2024</text>
+
+  <!-- Current B.E. phase: primary focal point -->
+  <circle cx="695" cy="155" r="70" fill="url(#present)"/>
+  <circle cx="695" cy="155" r="53" fill="#a855f7" opacity=".08" filter="url(#softGlow)"/>
+
+  <g transform="translate(695 155)" filter="url(#glow)">
+    <circle r="39" fill="#120a1e" stroke="#a855f7" stroke-width="1.8"/>
+    <circle r="31" fill="none" stroke="#c084fc" stroke-width=".8" stroke-dasharray="3 6"/>
+    <circle r="24" fill="url(#core)" opacity=".6"/>
+    <path d="M0 -19 L16 9 L0 19 L-16 9 Z" class="symbol" stroke-width="2"/>
+    <path d="M0 -19 L0 19 M-16 9 L16 9" class="symbol" opacity=".7"/>
+    <circle r="3" fill="#e9d5ff"/>
+  </g>
+
+  <text x="695" y="222" text-anchor="middle" class="label" fill="#e9d5ff">B.E. COMPUTER ENGINEERING</text>
+  <text x="695" y="241" text-anchor="middle" class="sub" fill="#c084fc">PRESENT · EVOLVING</text>
+
+  <!-- Graduation: restrained future milestone -->
+  <g transform="translate(900 155)" opacity=".6">
+    <circle r="17" fill="#170d24" stroke="#6d28d9" stroke-width="1.2"/>
+    <path d="M-10 -3 L0 -9 L10 -3 L0 3 Z M-6 1 L-6 7 L6 7 L6 1"
+          class="symbol" opacity=".75"/>
+  </g>
+  <text x="900" y="202" text-anchor="middle" class="label" opacity=".65">GRADUATION</text>
+  <text x="900" y="220" text-anchor="middle" class="sub">MAY 2028 · AHEAD</text>
+
+  <!-- Energy particles -->
+  <g fill="#c084fc">
+    <circle cx="205" cy="155" r="2"/>
+    <circle cx="402" cy="155" r="2"/>
+    <circle cx="595" cy="155" r="2"/>
+    <circle cx="805" cy="155" r="2"/>
+  </g>
+
+  <text x="500" y="280" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="10"
+        letter-spacing="3" fill="#6d5687">
+    EVERY MILESTONE SHAPES THE NEXT
+  </text>
+    <!-- Arcane frame -->
+  <rect x="10" y="10"
+        width="980" height="280"
+        rx="12"
+        fill="none"
+        stroke="#A855F7"
+        stroke-opacity=".32"/>
+
+  <rect x="17" y="17"
+        width="966" height="266"
+        rx="9"
+        fill="none"
+        stroke="#C4B5FD"
+        stroke-opacity=".12"/>
+</svg>

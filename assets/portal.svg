@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 82" width="520" height="82" role="img" aria-labelledby="title desc">
+<title id="title">Enter the Portfolio</title><desc id="desc">A violet arcane portal linking to the engineering portfolio.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100719"/><stop offset=".55" stop-color="#1a0b2b"/><stop offset="1" stop-color="#08050f"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9d5ff"/><stop offset=".45" stop-color="#c084fc"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#e9d5ff" stop-opacity=".9"/><stop offset=".35" stop-color="#a855f7" stop-opacity=".45"/><stop offset="1" stop-color="#6d28d9" stop-opacity="0"/></radialGradient>
+  <style>.turn{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}.flow{stroke-dasharray:3 8;animation:dash 5s linear infinite}.pulse{animation:breathe 3s ease-in-out infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes dash{to{stroke-dashoffset:-44}}@keyframes breathe{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+</defs>
+<rect width="520" height="82" rx="12" fill="url(#bg)"/><rect x="1" y="1" width="518" height="80" rx="11" fill="none" stroke="#8b5cf6" stroke-opacity=".42"/>
+<path d="M18 41H102 M418 41H502" stroke="url(#violet)" stroke-width="1.2"/>
+<path class="flow" d="M18 41H502" fill="none" stroke="#c084fc" opacity=".65" stroke-width=".8"/>
+<g transform="translate(74 41)"><circle r="34" fill="url(#core)"/><g class="turn" fill="none" stroke="url(#violet)"><circle r="29" stroke-dasharray="2 6"/><circle r="22" stroke-dasharray="35 8 8 8"/><path d="M0-20L17 10-17 10Z M0 20L17-10-17-10Z" stroke-width=".8"/></g><circle r="5" fill="#e9d5ff" class="pulse"/></g>
+<g transform="translate(446 41)" fill="none" stroke="#a78bfa"><circle r="18" stroke-dasharray="2 5"/><path d="M0-12L10 6-10 6Z M0 12L10-6-10-6Z"/></g>
+<text x="260" y="36" fill="#e9d5ff" font-family="Georgia,serif" font-size="21" letter-spacing="2" text-anchor="middle">ENTER THE PORTFOLIO</text>
+<text x="260" y="57" fill="#c4b5fd" font-family="Consolas,monospace" font-size="9" letter-spacing="2" text-anchor="middle">EXPLORE THE WORK · OPEN THE PORTAL</text>
+</svg>

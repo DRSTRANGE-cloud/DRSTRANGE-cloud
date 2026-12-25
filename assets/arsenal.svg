@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" role="img" aria-labelledby="title desc">
+<title id="title">Mystic Arsenal — Engineering Technology Stack</title>
+<desc id="desc">A unified violet technology index covering programming languages, frontend, backend, AI and LLM systems, databases, cloud infrastructure, API engineering, and developer tools.</desc>
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#08050f"/>
+    <stop offset=".55" stop-color="#13091f"/>
+    <stop offset="1" stop-color="#08050f"/>
+  </linearGradient>
+
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#4c1d95"/>
+    <stop offset=".5" stop-color="#c084fc"/>
+    <stop offset="1" stop-color="#4c1d95"/>
+  </linearGradient>
+
+  <radialGradient id="aura">
+    <stop stop-color="#9333ea" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+  </radialGradient>
+
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#a78bfa" stroke-opacity=".03"/>
+  </pattern>
+</defs>
+
+<!-- Cosmic background -->
+<rect width="900" height="510" rx="16" fill="url(#bg)"/>
+<rect width="900" height="510" rx="16" fill="url(#grid)"/>
+<ellipse cx="450" cy="260" rx="460" ry="300" fill="url(#aura)"/>
+
+<!-- Outer frame -->
+<rect x="1" y="1" width="898" height="508" rx="15" fill="none" stroke="#8b5cf6" stroke-opacity=".3"/>
+
+<!-- Header -->
+<g font-family="Consolas,Menlo,monospace">
+  <text x="34" y="34" fill="#a78bfa" font-size="10" letter-spacing="2.2">MYSTIC ARSENAL / TECHNOLOGY INDEX</text>
+  <text x="866" y="34" text-anchor="end" fill="#8b7ba8" font-size="10">TOOLS OF THE TRADE</text>
+</g>
+
+<path d="M30 52H870" stroke="url(#line)" stroke-opacity=".65"/>
+
+<!-- 01 / Languages -->
+<g>
+  <rect x="30" y="72" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="30" y="72" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="48" y="97" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">01 / LANGUAGES</text>
+  <text x="48" y="127" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Programming Languages</text>
+  <text x="48" y="155" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Python · TypeScript · JavaScript</text>
+  <text x="48" y="175" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Java · C++</text>
+  <path d="M48 184H268" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 02 / Frontend -->
+<g>
+  <rect x="322" y="72" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="322" y="72" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="340" y="97" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">02 / FRONTEND</text>
+  <text x="340" y="127" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Frontend Engineering</text>
+  <text x="340" y="155" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">React · Next.js · Redux Toolkit</text>
+  <text x="340" y="175" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Tailwind CSS · Framer Motion</text>
+  <path d="M340 184H560" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 03 / Backend -->
+<g>
+  <rect x="614" y="72" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="614" y="72" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="632" y="97" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">03 / BACKEND</text>
+  <text x="632" y="127" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Backend Engineering</text>
+  <text x="632" y="155" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Node.js · Express · FastAPI</text>
+  <text x="632" y="175" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Flask · REST APIs · JWT</text>
+  <path d="M632 184H852" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 04 / AI Systems -->
+<g>
+  <rect x="30" y="220" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="30" y="220" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="48" y="245" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">04 / AI SYSTEMS</text>
+  <text x="48" y="275" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">AI &amp; LLM Engineering</text>
+  <text x="48" y="303" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Gemini · Groq · LLM APIs</text>
+  <text x="48" y="323" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">AI Agents · Prompt Engineering</text>
+  <path d="M48 332H268" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 05 / Data -->
+<g>
+  <rect x="322" y="220" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="322" y="220" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="340" y="245" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">05 / DATA</text>
+  <text x="340" y="275" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Databases &amp; Data Engineering</text>
+  <text x="340" y="303" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">PostgreSQL · MongoDB · MySQL</text>
+  <text x="340" y="323" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Redis · SQLAlchemy · Mongoose</text>
+  <path d="M340 332H560" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 06 / Infrastructure -->
+<g>
+  <rect x="614" y="220" width="256" height="132" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="614" y="220" width="3" height="132" rx="1.5" fill="#c084fc"/>
+
+  <text x="632" y="245" fill="#a78bfa" font-family="Consolas,monospace" font-size="9.5" letter-spacing="1.2">06 / INFRASTRUCTURE</text>
+  <text x="632" y="275" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Cloud &amp; DevOps</text>
+  <text x="632" y="303" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">AWS · Docker · Docker Compose</text>
+  <text x="632" y="323" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">Vercel · Render · Linux</text>
+  <path d="M632 332H852" stroke="#8b5cf6" stroke-opacity=".22"/>
+</g>
+
+<!-- 07 / Developer Tools -->
+<g>
+  <rect x="30" y="368" width="840" height="108" rx="10" fill="#100a1c" stroke="#8b5cf6" stroke-opacity=".4"/>
+  <rect x="30" y="368" width="3" height="108" rx="1.5" fill="#c084fc"/>
+
+  <text x="50" y="397" fill="#a78bfa" font-family="Consolas,monospace" font-size="10" letter-spacing="1.5">07 / DEVELOPER TOOLS &amp; WORKFLOW</text>
+
+  <text x="50" y="433" fill="#f5e9ff" font-family="Arial,sans-serif" font-size="19" font-weight="700">Git · GitHub · Postman · VS Code · IntelliJ · Android Studio · Cursor</text>
+
+  <text x="50" y="456" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12.5">API Testing · Debugging · Version Control</text>
+
+  <text x="850" y="456" text-anchor="end" fill="#71658f" font-family="Consolas,monospace" font-size="10">LEARN · BUILD · ITERATE</text>
+</g>
+
+<!-- Arcane frame -->
+<rect x="10" y="10"
+      width="880" height="490"
+      rx="12"
+      fill="none"
+      stroke="#A855F7"
+      stroke-opacity=".32"/>
+
+<rect x="17" y="17"
+      width="866" height="476"
+      rx="9"
+      fill="none"
+      stroke="#C4B5FD"
+      stroke-opacity=".12"/>
+
+</svg>
