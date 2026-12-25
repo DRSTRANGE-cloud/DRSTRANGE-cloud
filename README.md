@@ -1,10 +1,18 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Deepak Yadav, Full Stack Engineer. AI Systems, Backend Engineering, Cloud Infrastructure. Building AI-powered products, from backend architecture to production deployment." /></p>
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Deepak Yadav — Full Stack Engineer working across AI systems, backend engineering and cloud infrastructure." /></p>
 
-<p align="center"><a href="https://deepak-yadav-dev.vercel.app/"><img src="./assets/portal.svg" width="420" alt="Enter the portfolio" /></a></p>
+<p align="center"><a href="https://deepak-yadav-dev.vercel.app/"><img src="./assets/portal.svg" width="520" alt="Enter the portfolio" /></a></p>
+
+<p align="center"><img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the sections of this profile." /></p>
+
+The real test starts after version one. Cross-origin auth, OAuth redirects, database migrations, rate limits: I trace the failure to its cause, fix it and ship again.
+
+## The Code I Work By
+
+<p align="center"><img src="./assets/principles.svg" width="100%" alt="Four engineering principles: follow the data; choose the simplest fit; make AI earn its place; ship, observe and refine." /></p>
 
 ## Six Portals
 
-<a href="https://sentinel-axon.vercel.app"><img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon: open live demo" /></a>
+<a href="https://sentinel-axon.vercel.app"><img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon — security events, explained incidents and analyst workflows. Open live demo." /></a>
 
 <details>
 <summary><b>Inside Sentinel Axon</b></summary>
@@ -22,7 +30,7 @@ A security operations platform that turns scattered application events into expl
 
 <p align="right"><a href="https://sentinel-axon.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Sentinel-Axon">Source code</a></p>
 
-<a href="https://cerevix-ai.vercel.app"><img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI: open live demo" /></a>
+<a href="https://cerevix-ai.vercel.app"><img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI — ATS scoring and adaptive mock interviews for a target role. Open live demo." /></a>
 
 <details>
 <summary><b>Inside Cerevix AI</b></summary>
@@ -40,7 +48,7 @@ Interview preparation built around a specific job: compare a resume with a job d
 
 <p align="right"><a href="https://cerevix-ai.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Cerevix-AI">Source code</a></p>
 
-<a href="https://criticizer.vercel.app"><img src="./assets/criticizer.svg" width="100%" alt="Criticizer: open live demo" /></a>
+<a href="https://criticizer.vercel.app"><img src="./assets/criticizer.svg" width="100%" alt="Criticizer — movie and TV discovery with reviews, watchlists and a conversational assistant. Open live demo." /></a>
 
 <details>
 <summary><b>Inside Criticizer</b></summary>
@@ -58,7 +66,7 @@ One place to discover movies and TV, review them and keep a watchlist.
 
 <p align="right"><a href="https://criticizer.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Criticizer">Source code</a></p>
 
-<a href="https://handmade-haven-live.vercel.app"><img src="./assets/haven.svg" width="100%" alt="Handmade Haven: open live demo" /></a>
+<a href="https://handmade-haven-live.vercel.app"><img src="./assets/haven.svg" width="100%" alt="Handmade Haven — a marketplace connecting artisans and buyers. Open live demo." /></a>
 
 <details>
 <summary><b>Inside Handmade Haven</b></summary>
@@ -68,7 +76,6 @@ A marketplace that lets artisans sell directly to customers.
 
 - Product discovery, cart, checkout and order tracking.
 - PayPal and Cash on Delivery, with role-based flows.
-- Subject of a published research paper.
 
 **Stack:** React, Redux, Node.js, Express, MongoDB Atlas, PayPal API
 
@@ -76,7 +83,7 @@ A marketplace that lets artisans sell directly to customers.
 
 <p align="right"><a href="https://handmade-haven-live.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Handmade-Haven">Source code</a></p>
 
-<a href="https://melofy1.netlify.app"><img src="./assets/melofy.svg" width="100%" alt="Melofy: open live demo" /></a>
+<a href="https://melofy1.netlify.app"><img src="./assets/melofy.svg" width="100%" alt="Melofy — a browser-native music player built with JavaScript. Open live demo." /></a>
 
 <details>
 <summary><b>Inside Melofy</b></summary>
@@ -93,7 +100,7 @@ A responsive web music player built without a framework, to work directly with t
 
 <p align="right"><a href="https://melofy1.netlify.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Melofy">Source code</a></p>
 
-<a href="https://github.com/DRSTRANGE-cloud/OrderSphere"><img src="./assets/ordersphere.svg" width="100%" alt="OrderSphere: open repository" /></a>
+<a href="https://github.com/DRSTRANGE-cloud/OrderSphere"><img src="./assets/ordersphere.svg" width="100%" alt="OrderSphere — order fulfilment tracking with audit history and SLA breach detection. Open repository." /></a>
 
 <details>
 <summary><b>Inside OrderSphere</b></summary>
@@ -111,29 +118,18 @@ An order fulfilment system that makes delays and status changes visible to each 
 
 <p align="right"><a href="https://github.com/DRSTRANGE-cloud/OrderSphere">Source code</a></p>
 
+<p align="center"><img src="./assets/thread.svg" width="100%" alt="A violet arcane thread marking the transition from selected work to engineering toolkit." /></p>
+
 ## Arsenal
 
-<p align="center"><img src="./assets/arsenal.svg" width="100%" alt="Programming Languages: Python, TypeScript, JavaScript, Java, C++; Frontend Engineering: React, Next.js, Redux Toolkit, Tailwind CSS, Framer Motion; Backend Engineering: Node.js, Express, FastAPI, Flask, JWT; AI and LLM Systems: Gemini, Groq, AI Agents; Databases and Data Engineering: PostgreSQL, MongoDB, MySQL, Redis, NumPy, Pandas; Cloud Infrastructure and DevOps: AWS, Docker, Docker Compose, Vercel, Render; Developer Tools: Git, GitHub, Postman, Cursor" /></p>
-
-<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
+<p align="center"><img src="./assets/arsenal.svg" width="100%" alt="Technology toolkit spanning programming languages, frontend, backend, AI and LLM systems, databases, cloud infrastructure and developer tools." /></p>
 
 ## Field Record
 
-**Former Cloud Intern, Heuristic Academy** (June to July 2024)<br>
-AWS compute, storage, identity, networking, scaling and monitoring: EC2, S3, IAM, VPC, ELB, Auto Scaling, Route 53, CloudWatch and CloudTrail.
+<p align="center"><img src="./assets/field-record.svg" width="100%" alt="Experience, research, certifications and job simulations: Former Cloud Intern at Heuristic Academy; IJPREMS research publication; AWS Academy and EduSkills credentials; Tata, JPMorgan Chase and Accenture Forage simulations." /></p>
 
-**Research publication**<br>
-[Handmade Haven: A Marketplace for Unique Artisan Creations – A Review](https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review), IJPREMS Vol. 04, Issue 11, November 2024. DOI: [10.58257/IJPREMS36923](https://www.doi.org/10.58257/IJPREMS36923)
+<p align="center"><a href="https://www.ijprems.com/ijprems-paper/handmade-haven-a-marketplace-for-unique-artisan-creations--a-review">Read the research paper</a> · <a href="https://www.doi.org/10.58257/IJPREMS36923">DOI: 10.58257/IJPREMS36923</a></p>
 
-**Certifications**
-
-- AWS Academy Graduate: Machine Learning for Natural Language Processing (Jul 2026)
-- Python Full Stack Development Internship, EduSkills Academy (Mar 2026)
-
-**Job simulations (Forage):** Tata GenAI Powered Data Analytics (Dec 2025), JPMorgan Chase Software Engineering (Dec 2025), Accenture UK Introduction to Technology (Jul 2025).
-
-<p align="center"><img src="./assets/journey.svg" width="100%" alt="Engineering journey: Diploma, AWS internship, publication, B.E. in progress, graduation in May 2028" /></p>
-
-<p align="center"><img src="./assets/thread.svg" width="420" alt="" /></p>
+<p align="center"><img src="./assets/journey.svg" width="100%" alt="Education: Diploma in Computer Engineering; B.E. in Computer Engineering at A.P. Shah Institute of Technology, in progress; expected graduation May 2028." /></p>
 
 <p align="center"><b>Open to full-stack, backend and applied AI opportunities.</b><br>Bring me the hard problem. <a href="https://deepak-yadav-dev.vercel.app/contact">Let’s build it.</a></p>

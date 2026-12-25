@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96" role="img" aria-labelledby="title desc">
+<title id="title">The Astral Thread</title>
+<desc id="desc">A continuous violet energy filament passing through a small arcane seal.</desc>
+<defs>
+  <linearGradient id="thread" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#4c1d95" stop-opacity="0"/>
+    <stop offset=".18" stop-color="#7c3aed" stop-opacity=".72"/>
+    <stop offset=".5" stop-color="#e9d5ff"/>
+    <stop offset=".82" stop-color="#7c3aed" stop-opacity=".72"/>
+    <stop offset="1" stop-color="#4c1d95" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="aura">
+    <stop offset="0" stop-color="#a855f7" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+  <style>
+    .flow{stroke-dasharray:3 13;animation:drift 8s linear infinite}
+    .seal{transform-box:fill-box;transform-origin:center;animation:turn 42s linear infinite}
+    .pulse{animation:breathe 4s ease-in-out infinite}
+    @keyframes drift{to{stroke-dashoffset:-128}}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    @keyframes breathe{50%{opacity:.38}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+</defs>
+<rect width="900" height="96" rx="12" fill="#08050f"/>
+<ellipse cx="450" cy="48" rx="180" ry="45" fill="url(#aura)"/>
+<path d="M0 48 C170 48 245 48 330 48 C380 48 390 31 450 31 C510 31 520 48 570 48 C655 48 730 48 900 48" fill="none" stroke="#7c3aed" stroke-width="7" opacity=".22" filter="url(#blur)"/>
+<path d="M0 48 C170 48 245 48 330 48 C380 48 390 31 450 31 C510 31 520 48 570 48 C655 48 730 48 900 48" fill="none" stroke="url(#thread)" stroke-width="1.4"/>
+<path class="flow" d="M0 48 H900" fill="none" stroke="#d8b4fe" stroke-width=".8" opacity=".75"/>
+<g fill="none" stroke="#8b5cf6" stroke-width=".8" opacity=".7">
+  <path d="M115 40l8 8-8 8-8-8z M785 40l8 8-8 8-8-8z"/>
+  <circle cx="115" cy="48" r="14" stroke-dasharray="2 5"/><circle cx="785" cy="48" r="14" stroke-dasharray="2 5"/>
+</g>
+<g transform="translate(450 31)">
+  <circle r="28" fill="url(#aura)"/>
+  <g class="seal" fill="none" stroke="url(#thread)">
+    <circle r="24" stroke-width=".9" stroke-dasharray="2 5"/>
+    <circle r="18" stroke-width=".8" stroke-dasharray="30 7 8 7"/>
+    <rect x="-12" y="-12" width="24" height="24" transform="rotate(45)" stroke-width=".8"/>
+    <path d="M0-16L9 0 0 16-9 0Z" stroke-width=".8"/>
+  </g>
+  <circle r="3.2" fill="#e9d5ff" class="pulse"/>
+</g>
+<g fill="#d8b4fe"><circle cx="250" cy="48" r="1.4"/><circle cx="650" cy="48" r="1.4"/><circle cx="355" cy="48" r="1"/><circle cx="545" cy="48" r="1"/></g>
+</svg>
