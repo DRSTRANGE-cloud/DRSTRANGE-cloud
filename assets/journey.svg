@@ -185,4 +185,18 @@
         letter-spacing="3" fill="#6d5687">
     EVERY MILESTONE SHAPES THE NEXT
   </text>
+    <!-- Arcane frame -->
+  <rect x="10" y="10"
+        width="980" height="280"
+        rx="12"
+        fill="none"
+        stroke="#A855F7"
+        stroke-opacity=".32"/>
+
+  <rect x="17" y="17"
+        width="966" height="266"
+        rx="9"
+        fill="none"
+        stroke="#C4B5FD"
+        stroke-opacity=".12"/>
 </svg>
