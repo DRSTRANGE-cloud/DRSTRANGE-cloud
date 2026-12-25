@@ -160,6 +160,6 @@ An order-fulfilment system that makes progress, delays and status changes visibl
 </p>
 
 <p align="center">
-  <strong>Open to full-stack, backend and applied AI opportunities.</strong><br />
+  <strong>Open to Full-Stack, Backend and Applied AI Opportunities.</strong><br />
   Bring me the hard problem. <a href="https://deepak-yadav-dev.vercel.app/contact">Let’s build it.</a>
 </p>
