@@ -367,13 +367,13 @@
     <circle cx="430" cy="184" r="2"
             fill="#e9d5ff"/>
 
-    <text x="62" y="228"
+    <text x="62" y="220"
           fill="#d8b4fe"
           font-size="26">
       Full Stack Engineer
     </text>
 
-    <text x="62" y="271"
+    <text x="62" y="260"
           fill="#c4b5fd"
           font-family="Arial, sans-serif"
           font-size="15"
@@ -381,7 +381,7 @@
       AI Systems · Backend Engineering
     </text>
 
-    <text x="62" y="296"
+    <text x="62" y="280"
           fill="#c4b5fd"
           font-family="Arial, sans-serif"
           font-size="15"
@@ -389,21 +389,21 @@
       Cloud Infrastructure
     </text>
 
-    <text x="62" y="337"
+    <text x="62" y="315"
           fill="#ded0ef"
           font-family="Arial, sans-serif"
           font-size="15">
       Building AI-powered products, from backend
     </text>
 
-    <text x="62" y="359"
+    <text x="62" y="335"
           fill="#ded0ef"
           font-family="Arial, sans-serif"
           font-size="15">
       architecture to production deployment.
     </text>
 
-    <text x="62" y="384"
+    <text x="62" y="370"
           fill="#c084fc"
           font-family="Consolas, monospace"
           font-size="11"

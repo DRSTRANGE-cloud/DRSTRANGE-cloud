@@ -12,22 +12,24 @@
   <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
 </p>
 
-<h2 align="center">⟡ &nbsp; THE CODE I WORK BY &nbsp; ⟡</h2>
-
 <p align="center">
-  <img src="./assets/principles.svg" width="100%" alt="Engineering principles: follow the data, choose the simplest fit, make AI earn its place, and ship, observe and refine." />
+  <img src="https://img.shields.io/badge/%E2%9F%A1_ENGINEERING_TENETS_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ ENGINEERING TENETS ⟡" />
 </p>
 
-<h2 align="center">⟡ &nbsp; SIX PORTALS &nbsp; ⟡</h2>
+<p align="center">
+  <img src="./assets/principles.svg" width="100%" alt="Engineering principles: investigate root causes, design for clarity and change, engineer practical AI features, and own outcomes beyond release." />
+</p>
 
 <p align="center">
-  <a href="https://sentinel-axon.vercel.app">
-    <img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon — security events, explained incidents and analyst workflows. View the live demo." />
-  </a>
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%9F%A1_PROJECT_PORTALS_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ PROJECT PORTALS ⟡" />
 </p>
 
 <details>
-<summary><strong>Sentinel Axon</strong> · Security Operations & Incident Intelligence</summary>
+  <summary><strong>Sentinel Axon</strong> · Security Operations &amp; Incident Intelligence</summary>
 
 A security operations platform that turns application telemetry into evidence-backed incidents and actionable analyst context.
 
@@ -37,17 +39,18 @@ A security operations platform that turns application telemetry into evidence-ba
 
 **Stack:** Next.js, TypeScript, FastAPI, SQLAlchemy, PostgreSQL (Neon), Groq
 
-<p><a href="https://sentinel-axon.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Sentinel-Axon">Source</a></p>
+**[Live demo](https://sentinel-axon.vercel.app)** · [Source](https://github.com/DRSTRANGE-cloud/Sentinel-Axon)
+
 </details>
 
 <p align="center">
-  <a href="https://cerevix-ai.vercel.app">
-    <img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI — job-specific ATS analysis and adaptive mock interviews. View the live demo." />
+  <a href="https://sentinel-axon.vercel.app">
+    <img src="./assets/sentinel.svg" width="100%" alt="Sentinel Axon — security events, explained incidents and analyst workflows. View the live demo." />
   </a>
 </p>
 
 <details>
-<summary><strong>Cerevix AI</strong> · Career Preparation</summary>
+  <summary><strong>Cerevix AI</strong> · Career Preparation</summary>
 
 An interview-preparation platform that tailors resume analysis and practice interviews to a target role.
 
@@ -57,17 +60,18 @@ An interview-preparation platform that tailors resume analysis and practice inte
 
 **Stack:** React, Node.js, Express, MongoDB Atlas, Gemini, Puppeteer
 
-<p><a href="https://cerevix-ai.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Cerevix-AI">Source</a></p>
+**[Live demo](https://cerevix-ai.vercel.app)** · [Source](https://github.com/DRSTRANGE-cloud/Cerevix-AI)
+
 </details>
 
 <p align="center">
-  <a href="https://criticizer.vercel.app">
-    <img src="./assets/criticizer.svg" width="100%" alt="Criticizer — movie and TV discovery, reviews, watchlists and a conversational assistant. View the live demo." />
+  <a href="https://cerevix-ai.vercel.app">
+    <img src="./assets/cerevix.svg" width="100%" alt="Cerevix AI — job-specific ATS analysis and adaptive mock interviews. View the live demo." />
   </a>
 </p>
 
 <details>
-<summary><strong>Criticizer</strong> · Movie & TV Discovery</summary>
+  <summary><strong>Criticizer</strong> · Movie &amp; TV Discovery</summary>
 
 A discovery and community platform for exploring movies and TV, sharing reviews and managing watchlists.
 
@@ -77,17 +81,18 @@ A discovery and community platform for exploring movies and TV, sharing reviews 
 
 **Stack:** React, FastAPI, MongoDB Atlas, Groq, TMDB API
 
-<p><a href="https://criticizer.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Criticizer">Source</a></p>
+**[Live demo](https://criticizer.vercel.app)** · [Source](https://github.com/DRSTRANGE-cloud/Criticizer)
+
 </details>
 
 <p align="center">
-  <a href="https://handmade-haven-live.vercel.app">
-    <img src="./assets/haven.svg" width="100%" alt="Handmade Haven — an online marketplace connecting independent artisans with buyers. View the live demo." />
+  <a href="https://criticizer.vercel.app">
+    <img src="./assets/criticizer.svg" width="100%" alt="Criticizer — movie and TV discovery, reviews, watchlists and a conversational assistant. View the live demo." />
   </a>
 </p>
 
 <details>
-<summary><strong>Handmade Haven</strong> · Artisan Marketplace</summary>
+  <summary><strong>Handmade Haven</strong> · Artisan Marketplace</summary>
 
 A full-stack marketplace that helps artisans sell their work directly to customers.
 
@@ -97,7 +102,28 @@ A full-stack marketplace that helps artisans sell their work directly to custome
 
 **Stack:** React, Redux, Node.js, Express, MongoDB Atlas, PayPal API
 
-<p><a href="https://handmade-haven-live.vercel.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Handmade-Haven">Source</a></p>
+**[Live demo](https://handmade-haven-live.vercel.app)** · [Source](https://github.com/DRSTRANGE-cloud/Handmade-Haven)
+
+</details>
+
+<p align="center">
+  <a href="https://handmade-haven-live.vercel.app">
+    <img src="./assets/haven.svg" width="100%" alt="Handmade Haven — an online marketplace connecting independent artisans with buyers. View the live demo." />
+  </a>
+</p>
+
+<details>
+  <summary><strong>Melofy</strong> · Browser Music Player</summary>
+
+A responsive music player built with native browser technologies, without a frontend framework.
+
+- Loads album and track collections dynamically from JSON metadata.
+- Implements custom seeking and volume controls on the HTML5 Audio API.
+
+**Stack:** HTML5, CSS3, JavaScript
+
+**[Live demo](https://melofy1.netlify.app)** · [Source](https://github.com/DRSTRANGE-cloud/Melofy)
+
 </details>
 
 <p align="center">
@@ -107,26 +133,7 @@ A full-stack marketplace that helps artisans sell their work directly to custome
 </p>
 
 <details>
-<summary><strong>Melofy</strong> · Browser Music Player</summary>
-
-A responsive music player built with native browser technologies, without a frontend framework.
-
-- Loads album and track collections dynamically from JSON metadata.
-- Implements custom seeking and volume controls on the HTML5 Audio API.
-
-**Stack:** HTML5, CSS3, JavaScript
-
-<p><a href="https://melofy1.netlify.app">Live demo</a> · <a href="https://github.com/DRSTRANGE-cloud/Melofy">Source</a></p>
-</details>
-
-<p align="center">
-  <a href="https://github.com/DRSTRANGE-cloud/OrderSphere">
-    <img src="./assets/ordersphere.svg" width="100%" alt="OrderSphere — order fulfilment tracking with audit history and SLA breach detection. View the repository." />
-  </a>
-</p>
-
-<details>
-<summary><strong>OrderSphere</strong> · Order Fulfilment & Tracking</summary>
+  <summary><strong>OrderSphere</strong> · Order Fulfilment &amp; Tracking</summary>
 
 An order-fulfilment system that makes progress, delays and status changes visible across operational roles.
 
@@ -136,30 +143,76 @@ An order-fulfilment system that makes progress, delays and status changes visibl
 
 **Stack:** Flask, MySQL, Jinja2, Werkzeug
 
-<p><a href="https://github.com/DRSTRANGE-cloud/OrderSphere">Source</a></p>
+[Source](https://github.com/DRSTRANGE-cloud/OrderSphere)
+
 </details>
+
+<p align="center">
+  <a href="https://github.com/DRSTRANGE-cloud/OrderSphere">
+    <img src="./assets/ordersphere.svg" width="100%" alt="OrderSphere — order fulfilment tracking with audit history and SLA breach detection. View the repository." />
+  </a>
+</p>
 
 <p align="center">
   <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting selected projects to the engineering toolkit." />
 </p>
 
-<h2 align="center">⟡ &nbsp; ARSENAL &nbsp; ⟡</h2>
-
 <p align="center">
-  <img src="./assets/arsenal.svg" width="100%" alt="Technology toolkit across programming languages, frontend and backend engineering, AI and LLM systems, databases, cloud infrastructure and developer tools." />
-</p>
-
-<h2 align="center">⟡ &nbsp; FIELD RECORD &nbsp; ⟡</h2>
-
-<p align="center">
-  <img src="./assets/field-record.svg" width="100%" alt="Professional experience, research publication, certifications and job simulations." />
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="https://img.shields.io/badge/%E2%9F%A1_MYSTIC_ARSENAL_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ MYSTIC ARSENAL ⟡" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="Education journey: Diploma in Computer Engineering and B.E. in Computer Engineering at A.P. Shah Institute of Technology, expected May 2028." />
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="./assets/arsenal.svg" width="100%" alt="Technology toolkit across programming languages, frontend and backend engineering, AI and LLM systems, databases, cloud infrastructure and developer tools." />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
+</p>
+
+<p align="center">
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="https://img.shields.io/badge/%E2%9F%A1_FIELD_RECORD_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ FIELD RECORD ⟡" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="./assets/field-record.svg" width="100%" alt="Professional experience, research publication, certifications and programs." />
+  </a>
+</p>
+<p align="center">
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
+</p>
+<p align="center">
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="https://img.shields.io/badge/%E2%9F%A1_ARCANE_PATH_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ ARCANE PATH ⟡" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://deepak-yadav-dev.vercel.app/about">
+    <img src="./assets/journey.svg" width="100%" alt="Education journey: Diploma in Computer Engineering and B.E. in Computer Engineering at A.P. Shah Institute of Technology, expected May 2028." />
+  </a>
 </p>
 
 <p align="center">
   <strong>Open to Full-Stack, Backend and Applied AI Opportunities.</strong><br />
-  Bring me the hard problem. <a href="https://deepak-yadav-dev.vercel.app/contact">Let’s build it.</a>
+  Bring me the hard problem.
+</p>
+
+<p align="center">
+  <a href="https://deepak-yadav-dev.vercel.app/contact">
+    <img src="https://img.shields.io/badge/%E2%9C%A7_ENTER_MY_PORTAL-6D28D9?style=for-the-badge&labelColor=090610" alt="Enter my portfolio and get in touch" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Think clearly · Build reliably · Keep exploring</sub>
+</p>
+<p align="center">
+  <img src="./assets/thread.svg" width="100%" alt="A violet arcane thread connecting the profile's sections." />
 </p>

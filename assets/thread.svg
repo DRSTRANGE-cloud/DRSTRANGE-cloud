@@ -24,7 +24,6 @@
     @media(prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
 </defs>
-<rect width="900" height="96" rx="12" fill="#08050f"/>
 <ellipse cx="450" cy="48" rx="180" ry="45" fill="url(#aura)"/>
 <path d="M0 48 C170 48 245 48 330 48 C380 48 390 31 450 31 C510 31 520 48 570 48 C655 48 730 48 900 48" fill="none" stroke="#7c3aed" stroke-width="7" opacity=".22" filter="url(#blur)"/>
 <path d="M0 48 C170 48 245 48 330 48 C380 48 390 31 450 31 C510 31 520 48 570 48 C655 48 730 48 900 48" fill="none" stroke="url(#thread)" stroke-width="1.4"/>
