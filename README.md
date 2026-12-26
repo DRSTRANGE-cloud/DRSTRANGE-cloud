@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9F%A1_PROJECT_PORTALS_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ PROJECT PORTALS ⟡" />
+  <img src="https://img.shields.io/badge/%E2%9F%A1_Project_Astral_%E2%9F%A1-24103E?style=for-the-badge&labelColor=090610" alt="⟡ Project Astral ⟡" />
 </p>
 
 <details>
@@ -206,8 +206,8 @@ An order-fulfilment system that makes progress, delays and status changes visibl
 
 <p align="center">
   <a href="https://deepak-yadav-dev.vercel.app/contact">
-    <img src="https://img.shields.io/badge/%E2%9C%A7_ENTER_MY_PORTAL-6D28D9?style=for-the-badge&labelColor=090610" alt="Enter my portfolio and get in touch" />
-  </a>
+  <img src="https://img.shields.io/badge/%E2%9F%A1_CROSS_THE_VEIL_%E2%9F%A1-4B247A?style=for-the-badge&labelColor=090610" alt="⟡ Cross the Veil ⟡" />
+</a>
 </p>
 
 <p align="center">
